@@ -1,0 +1,29 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "realms:void_wraith",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "components": {
+      "minecraft:type_family": {"family": ["boss", "monster", "mob"]},
+      "minecraft:health": {"value": 260, "max": 260},
+      "minecraft:movement": {"value": 0.3},
+      "minecraft:attack": {"damage": 10},
+      "minecraft:collision_box": {"width": 1.4, "height": 2.6},
+      "minecraft:navigation.walk": {"can_walk": true},
+      "minecraft:movement.basic": {},
+      "minecraft:jump.static": {},
+      "minecraft:behavior.melee_attack": {"priority": 2, "speed_multiplier": 1.3},
+      "minecraft:behavior.nearest_attackable_target": {"priority": 1, "must_see": true, "entity_types": [{"filters": {"test": "is_family", "subject": "other", "value": "player"}, "max_dist": 48}]},
+      "minecraft:behavior.random_stroll": {"priority": 6},
+      "minecraft:behavior.look_at_player": {"priority": 7, "look_distance": 16},
+      "minecraft:loot": {"table": "loot_tables/entities/void_wraith.json"},
+      "minecraft:physics": {},
+      "minecraft:pushable": {"is_pushable": true},
+      "minecraft:nameable": {}
+    }
+  }
+}

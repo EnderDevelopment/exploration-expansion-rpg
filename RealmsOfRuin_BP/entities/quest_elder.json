@@ -1,0 +1,36 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "realms:quest_elder",
+      "is_spawnable": true,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "components": {
+      "minecraft:type_family": {"family": ["npc", "mob"]},
+      "minecraft:health": {"value": 40, "max": 40},
+      "minecraft:movement": {"value": 0.2},
+      "minecraft:collision_box": {"width": 0.8, "height": 2.0},
+      "minecraft:navigation.walk": {"can_walk": true},
+      "minecraft:movement.basic": {},
+      "minecraft:jump.static": {},
+      "minecraft:behavior.random_stroll": {"priority": 6, "speed_multiplier": 0.6},
+      "minecraft:behavior.look_at_player": {"priority": 5, "look_distance": 12},
+      "minecraft:physics": {},
+      "minecraft:pushable": {"is_pushable": true},
+      "minecraft:nameable": {},
+      "minecraft:interact": {
+        "interactions": [
+          {
+            "on_interact": {"event": "realms:quest_talk"},
+            "interact_text": "action.interact.quest_elder"
+          }
+        ]
+      }
+    },
+    "events": {
+      "realms:quest_talk": {}
+    }
+  }
+}

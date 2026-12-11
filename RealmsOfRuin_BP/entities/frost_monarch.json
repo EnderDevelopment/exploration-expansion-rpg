@@ -1,0 +1,29 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "realms:frost_monarch",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "components": {
+      "minecraft:type_family": {"family": ["boss", "monster", "mob"]},
+      "minecraft:health": {"value": 280, "max": 280},
+      "minecraft:movement": {"value": 0.26},
+      "minecraft:attack": {"damage": 12},
+      "minecraft:collision_box": {"width": 1.8, "height": 3.0},
+      "minecraft:navigation.walk": {"can_walk": true},
+      "minecraft:movement.basic": {},
+      "minecraft:jump.static": {},
+      "minecraft:behavior.melee_attack": {"priority": 2, "speed_multiplier": 1.1},
+      "minecraft:behavior.nearest_attackable_target": {"priority": 1, "must_see": true, "entity_types": [{"filters": {"test": "is_family", "subject": "other", "value": "player"}, "max_dist": 48}]},
+      "minecraft:behavior.random_stroll": {"priority": 6},
+      "minecraft:behavior.look_at_player": {"priority": 7, "look_distance": 16},
+      "minecraft:loot": {"table": "loot_tables/entities/frost_monarch.json"},
+      "minecraft:physics": {},
+      "minecraft:pushable": {"is_pushable": true},
+      "minecraft:nameable": {}
+    }
+  }
+}
